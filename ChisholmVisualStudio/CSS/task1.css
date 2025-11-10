@@ -1,0 +1,16 @@
+/*CSS filer for CSS Activity 1*/
+h1{
+    color: red;
+    font-size: 1.6em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h2{
+    color: rgb(0,0,255);
+    font-size: 1.4em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+li{
+    color: #3bbd3b;
+    font-size: 1.1em;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
